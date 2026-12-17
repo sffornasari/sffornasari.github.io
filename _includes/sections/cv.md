@@ -3,7 +3,7 @@
 <div class="cv-item">
 <div class="dates">2020–2024</div>
 <div class="role">PhD in Earth Sciences, Fluid Dynamics and Mathematics</div>
-University of Trieste, Dept. of Mathematics and Geosciences. Degree awarded 22 March 2024.
+University of Trieste, Dept. of Mathematics, Informatics and Geosciences. Degree awarded 22 March 2024.
 Thesis: <em>Development of machine learning approaches for real-time ground-shaking maps reconstruction.</em>
 Advisor: Giovanni Costa. Co-advisor: Veronica Pazzi.
 </div>
@@ -29,7 +29,7 @@ Advisor: Fabio Romanelli. Co-advisors: Franco Vaccari, Alessandro Vuan.
 <div class="cv-item">
 <div class="dates">16 Nov 2023 – present</div>
 <div class="role">Postdoctoral Research Fellow (Assegno di Ricerca)</div>
-University of Trieste, Dept. of Mathematics, Computer Science and Geosciences. Machine-learning and Bayesian techniques applied to real-time analysis of accelerometric data for civil-protection purposes: ground-shaking maps, earthquake early warning, spectral decomposition, seismic-noise analysis, and landslide characterization.
+University of Trieste, Dept. of Mathematics, Informatics and Geosciences. Machine-learning and Bayesian techniques applied to real-time analysis of accelerometric data for civil-protection purposes: ground-shaking maps, earthquake early warning, spectral decomposition, seismic-noise analysis, and landslide characterization.
 </div>
 
 <div class="cv-item">
